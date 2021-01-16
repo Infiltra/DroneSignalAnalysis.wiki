@@ -1,0 +1,2 @@
+I primed this file primarily to understand the windows that I can use in this case for my analysis.But at the end I decided to roll with kaiser window for now at least.
+The file can be run and checked on what is happening.
