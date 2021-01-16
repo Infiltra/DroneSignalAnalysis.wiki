@@ -1,2 +1,3 @@
 Welcome to the DroneSignalAnalysis wiki!
-This repository is a collection of Drone Signals collected and processed and parsed using MATLAB. The scripts and their operations and definition is given and listed along with this wiki. I can be contacted @ adityaarunkumarphi@gmail.com
+
+This repository contains MATLAB scripts of the Drone Signal Dataset found in IEEE DataPort The Initial scripts provided by the DataSet creators were for normal operation This script does a bunch of signal operations to get a bit more in-depth quantitative and qualitative analysis of the signals in questions and uses MATLAB's built-in "gpuArray" function and "gather" functions to move data from GPU to CPU for ease of analysis.
