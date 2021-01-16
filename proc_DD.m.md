@@ -1,0 +1,1 @@
+This file takes the GPU arrays and plots them down to the CPU and does a bunch of signal statistics operations like spectral entropy, power spectrum, kurtosis, window optimization. This script will be further expanded and modified in the due course of this thing
